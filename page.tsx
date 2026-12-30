@@ -1,0 +1,3 @@
+export default function RegisterPage() {
+  return <main className="register"><a className="brand" href="/">My Church Portal</a><section className="registerCard"><span className="eyebrow">GET STARTED</span><h1>Create your church workspace</h1><p className="muted">Your 7-day trial starts without collecting payment details. Account registration will be enabled when authentication is configured.</p><p><b>Next step:</b> Contact your platform administrator to enable your church workspace.</p><a className="button primary" href="/">Back to home</a></section></main>;
+}
